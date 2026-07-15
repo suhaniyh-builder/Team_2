@@ -1,1 +1,3 @@
 Hi this is Sumena Kharel . I am at Avinto today learning Git.
+Github is open source code. We have 2 mentors.
+git 
